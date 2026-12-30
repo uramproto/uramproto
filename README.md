@@ -1,6 +1,6 @@
-# Hi, I'm Nyx 👋 
+# Hi, I'm Uram 👋 
 
-i code things - protogen - she/her - contribute to my garbage code please 
+name is short for uranium, she/her, trans, software dev, contribute to my garbage code please
 
 ## GitHub Stats
 
